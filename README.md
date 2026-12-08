@@ -555,9 +555,9 @@ document.getElementById("downloadBtn").addEventListener("click", () => {
 
 // Initial setup
 setupCanvas();
-'''
+```
 style.css
-'''
+```
 * {
     margin: 0;
     padding: 0;
